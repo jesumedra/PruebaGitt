@@ -1,0 +1,5 @@
+libros rocomendados:
+1. introduccion a git
+2. programacion para principieantes
+3. diagramas de fllujo
+44. java para principiantes

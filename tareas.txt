@@ -1,0 +1,3 @@
+Tareas pendientes:
+1. Aprender git hub
+2. practicar comandos git (Hecho)
