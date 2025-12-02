@@ -2,4 +2,4 @@ Mi primer proyecto en git
 
 Tareas pendientes
 1. Aprender HitHub
-2. Practicar Comandos Git
+2. Practicar Comandos Git  (hola)
